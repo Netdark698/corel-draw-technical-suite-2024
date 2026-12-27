@@ -62,3 +62,4 @@ Set your document scale and create your layer structure before drawing anything,
 Corel Draw Technical Suite 2024 is a product of Corel Corporation. Corel and CorelDRAW are trademarks or registered trademarks of Corel Corporation in various countries. This page is an independent Q&A write-up and is not affiliated with or endorsed by Corel.
 
 <!-- m:26afadad15 -->
+
